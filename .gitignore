@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.gapfinder-baseline.json
+.DS_Store
